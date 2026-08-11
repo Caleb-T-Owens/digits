@@ -1,0 +1,12 @@
+[tasks.dev]
+run = "./main"
+depends = ["build"]
+
+[tasks.build]
+run = "ghc main.hs -O2 -Wall -Wcompat -Wincomplete-record-updates -Wincomplete-uni-patterns -Wredundant-constraints"
+
+[tools]
+ghcup = "latest"
+
+[env]
+_.path = ["{{env.HOME}}/.ghcup/bin"]
